@@ -4,8 +4,8 @@
   "title": "Product Constitution",
   "summary": "Approved identity, five pillars and ten law responsibilities with original 20-law mapping and precedence. Seven standards preserve applicable requirements; source-level gaps explicitly reconciled before final adoption.",
   "kind": "workflow",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "verified",
+  "implementation_status": "implemented",
   "idea_ids": [
     "IDEA-000001",
     "IDEA-000002",
@@ -17,8 +17,22 @@
     "Seven standards preserve applicable requirements; source-level gaps explicitly reconciled before final adoption."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7730512046",
+      "https://github.com/vixttha/Meta-Prompt-Library/actions/runs/49644190954",
+      "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    ]
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "G1 constitution and seven supporting standards accepted and integrated; five pillars and ten laws verified, original twenty objectives mapped in pinned IDEA-000002. Recovered historical-source limitation accepted. Documentation-only capability.",
+      "source_sha": "159f18e9b8783f5f09e12652172fad5820460c37",
+      "source_path": "CONSTITUTION.md",
+      "receipt": "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

@@ -19,6 +19,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "G1 classification standard and planning catalog delivered; 18 candidate categories and 40 original concepts structurally checked. Actual official prompt classification and category activation remain future work.",
+      "source_sha": "159f18e9b8783f5f09e12652172fad5820460c37",
+      "source_path": "standards/CLASSIFICATION.md",
+      "receipt": "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

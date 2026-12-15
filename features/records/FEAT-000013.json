@@ -4,8 +4,8 @@
   "title": "Contribution and Maintenance Governance",
   "summary": "Six contribution families, eight statuses and six approval stages with proportionate records and event-driven maintenance. Explicit owner scope, rights/provenance review and no automatic merge, scheduling or peer dependencies.",
   "kind": "workflow",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "verified",
+  "implementation_status": "implemented",
   "idea_ids": [
     "IDEA-000017",
     "IDEA-000019",
@@ -16,8 +16,22 @@
     "Explicit owner scope, rights/provenance review and no automatic merge, scheduling or peer dependencies."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7730512046",
+      "https://github.com/vixttha/Meta-Prompt-Library/actions/runs/49644190954",
+      "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    ]
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "G1 contribution and maintenance governance documents six contribution families, eight statuses, six approval stages, event-driven maintenance and explicit authority, rights and preservation boundaries. Accepted documentation-only scope; no future contribution or lifecycle operations claimed.",
+      "source_sha": "159f18e9b8783f5f09e12652172fad5820460c37",
+      "source_path": "standards/CONTRIBUTION-MAINTENANCE.md",
+      "receipt": "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

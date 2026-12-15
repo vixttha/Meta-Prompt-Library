@@ -20,6 +20,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "G1 composition standard and ten planning combinations delivered; candidate component order, dispositions and two pilot dependency sets verified. No official version-pinned combinations or combined-use evaluations exist.",
+      "source_sha": "159f18e9b8783f5f09e12652172fad5820460c37",
+      "source_path": "standards/COMPOSITION.md",
+      "receipt": "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

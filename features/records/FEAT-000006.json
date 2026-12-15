@@ -20,6 +20,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "G1 shared planning catalog and canonical navigation design delivered; 49 candidate IDs and links checked. Official canonical content and shared live discovery catalog remain future scope.",
+      "source_sha": "159f18e9b8783f5f09e12652172fad5820460c37",
+      "source_path": "CATALOG.md",
+      "receipt": "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

@@ -4,8 +4,8 @@
   "title": "Custom Composition Guidance",
   "summary": "Document private composition approaches, context transfer, conflict and redundancy handling; distinguish unofficial from official. Usage is subject to actual applicable rights and receiving environment authority, with no mandatory runtime.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "verified",
+  "implementation_status": "implemented",
   "idea_ids": [
     "IDEA-000008",
     "IDEA-000011",
@@ -16,8 +16,22 @@
     "Usage is subject to actual applicable rights and receiving environment authority, with no mandatory runtime."
   ],
   "testing": {
-    "status": "untested"
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7730512046",
+      "https://github.com/vixttha/Meta-Prompt-Library/actions/runs/49644190954",
+      "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    ]
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "G1 private custom-composition guidance documents context transfer, conflict and overlap handling, official/unofficial distinction, applicable rights and authority, and no mandatory runtime. Accepted documentation only; no behavioral effectiveness claim.",
+      "source_sha": "159f18e9b8783f5f09e12652172fad5820460c37",
+      "source_path": "standards/COMPOSITION.md",
+      "receipt": "https://github.com/vixttha/Meta-Prompt-Library/pull/1#issuecomment-7749404828"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }
