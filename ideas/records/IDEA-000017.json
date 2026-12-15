@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000017",
   "title": "Controlled contribution and maintenance",
-  "summary": "Six contribution families: content expansion, content improvement, research/quality, discovery/documentation, lifecycle/preservation, governance/rights. Eight statuses and six scoped authorization stages. Event-driven maintenance, proportionate records and review, rights checks, sensitive reports handled appropriately; no mandatory scheduling or auto-merge.",
+  "summary": "Six contribution families: content expansion, content improvement, research/quality, discovery/documentation, lifecycle/preservation, governance/rights. Eight statuses and six scoped authorization stages. Event-driven maintenance, proportionate records and review, rights checks, sensitive reports handled appropriately; no mandatory scheduling or auto-merge. Reconciled 20 contribution labels are retained as subtypes, not verified as an exact original count: new prompt, family, combination, coverage gap; prompt improvement, prompt correction, combination correction, simplification; research, evaluation, defect report; relationship, classification, human discovery, agent discovery, documentation improvement; lifecycle, historical correction; licensing concern, quality standard improvement. Preserve all meaningful prior contribution requirements regardless of labels. The full original questionnaire wording was not recovered; no additional governance systems are required.",
   "kind": "process",
   "origin": {
     "created_by": "joint",

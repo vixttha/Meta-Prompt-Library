@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000002",
   "title": "Five-pillar product architecture",
-  "summary": "Universal Prompt Content; Human Discovery; Agent-Assisted Discovery; Prompt Composition; Quality and Continuous Preservation. Ten proposed consolidated laws and seven supporting standards, with governing precedence and requirement preservation. No sixth pillar.",
+  "summary": "Universal Prompt Content; Human Discovery; Agent-Assisted Discovery; Prompt Composition; Quality and Continuous Preservation. Ten proposed consolidated laws and seven supporting standards, with governing precedence and requirement preservation. No sixth pillar. Original law objectives map as follows: 01 Universal Reusability (001,003); 02 Independent and Canonical Content (002); 03 Context and Capability Integrity (004,005,006); 04 Authority and Trust Preservation (007); 05 Evidence and Outcome Integrity (008,013,014,016); 06 Composition and Relationship Integrity (009,010); 07 Distinct Value and Simplicity (011,012); 08 Continuous Preservation (015,017); 09 Product Identity and Independence (019); 10 Controlled Governance (018,020). All 20 candidate IDs mapped at objective level, not verbatim requirement verification. Seven standard responsibilities: classification; individual prompts; discovery; composition; quality and evidence; versioning and lifecycle; contribution and maintenance. Approved decisions prevail; reconciliation replaces only explicitly affected scope; unresolved conflicts remain open.",
   "kind": "architecture",
   "origin": {
     "created_by": "joint",
