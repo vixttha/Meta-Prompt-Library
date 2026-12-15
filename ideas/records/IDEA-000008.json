@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000008",
+  "title": "Private custom prompt composition",
+  "summary": "Support private human/agent-assembled combinations subject to eventual applicable rights. Preserve official versus custom identity, exact references where feasible, authority, compatibility, relevant context and limitations. Sequential, complementary (not multi-agent), conditional and bounded iterative types; stopping conditions; no execution engine.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Composition"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000007"
+  ],
+  "evidence": []
+}

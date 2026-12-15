@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000020",
+  "title": "Unlimited meaningful domain expansion",
+  "summary": "Engineering first, all meaningful domains later; 500 prompts and 30 categories are scale possibilities not quotas. No mandatory runtime, software application, provider or automatic generation; preserve distinct value and equal human/agent usability as scale increases.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Product identity"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000010",
+    "IDEA-000013"
+  ],
+  "evidence": []
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000023",
+  "title": "Deferred and consolidated content preservation",
+  "summary": "Preserve C07 completion claim responsibility in C02, D04 complexity in D02, E02 repository history in A03. A06 recovery feasibility and C05 standalone triple verification deferred. B03,B09,C01,F10 conditional. Nine category opportunities outside initial list: Discovery, Code Quality, Refactoring, Reliability, Configuration, Product Design, Implementation, Lifecycle Management, Knowledge Management. Prompt self-improvement/authorized revision remains distinct future opportunity. No permanent rejection.",
+  "kind": "process",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Preservation"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000010",
+    "IDEA-000013",
+    "IDEA-000016",
+    "IDEA-000021"
+  ],
+  "evidence": []
+}

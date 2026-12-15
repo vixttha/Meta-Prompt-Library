@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000012",
+  "title": "Independent Versioning and Lifecycle",
+  "summary": "Stable identities, content versions and record revisions distinct; exact pins and evidence continuity. Separate official lifecycle, candidate decisions, development activity and availability; preserve history and justified withdrawal.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000015",
+    "IDEA-000016",
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Stable identities, content versions and record revisions distinct; exact pins and evidence continuity.",
+    "Separate official lifecycle, candidate decisions, development activity and availability; preserve history and justified withdrawal."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

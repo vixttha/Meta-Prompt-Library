@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000015",
+  "title": "Historical Continuity and Release Preservation",
+  "summary": "Preserve original decisions, exact historical revisions, candidate dispositions, evidence and applicable licenses. Release is coherent across all five pillars with explicit scope, applicable checks and separate owner integration/publication approval.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000015",
+    "IDEA-000016",
+    "IDEA-000017",
+    "IDEA-000022",
+    "IDEA-000023",
+    "IDEA-000024"
+  ],
+  "acceptance_criteria": [
+    "Preserve original decisions, exact historical revisions, candidate dispositions, evidence and applicable licenses.",
+    "Release is coherent across all five pillars with explicit scope, applicable checks and separate owner integration/publication approval."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000002",
+  "title": "Five-pillar product architecture",
+  "summary": "Universal Prompt Content; Human Discovery; Agent-Assisted Discovery; Prompt Composition; Quality and Continuous Preservation. Ten proposed consolidated laws and seven supporting standards, with governing precedence and requirement preservation. No sixth pillar.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Architecture"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000001"
+  ],
+  "evidence": []
+}

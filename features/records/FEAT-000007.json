@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000007",
+  "title": "Prompt Families and Alternative Comparisons",
+  "summary": "Evaluate both provisional families against actual alternative value; reclassify if unjustified. Preserve six reclassified concepts and compare meaningful differences and limitations.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006",
+    "IDEA-000009",
+    "IDEA-000013"
+  ],
+  "acceptance_criteria": [
+    "Evaluate both provisional families against actual alternative value; reclassify if unjustified.",
+    "Preserve six reclassified concepts and compare meaningful differences and limitations."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

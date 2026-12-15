@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000016",
+  "title": "Continuous historical preservation",
+  "summary": "Active, Deprecated and Retired official lifecycle; proposal, availability, development activity, legacy and historical relevance separate. Preserve exact versions, evidence, dispositions and replacement relationships; lawful privacy/security exceptions; stable or maintenance-only is not retirement.",
+  "kind": "process",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Preservation"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000015"
+  ],
+  "evidence": []
+}

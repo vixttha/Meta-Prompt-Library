@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000008",
+  "title": "Official Prompt Combinations",
+  "summary": "Each accepted combination pins exact available component versions, defines order/conditions, compatibility, authority, stopping and outcomes. Separate appropriate combined-use evaluation establishes distinct value; preserve all ten planning candidates.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000007",
+    "IDEA-000009",
+    "IDEA-000012",
+    "IDEA-000015",
+    "IDEA-000022"
+  ],
+  "acceptance_criteria": [
+    "Each accepted combination pins exact available component versions, defines order/conditions, compatibility, authority, stopping and outcomes.",
+    "Separate appropriate combined-use evaluation establishes distinct value; preserve all ten planning candidates."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

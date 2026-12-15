@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000010",
+  "title": "Prompt Relationship and Compatibility Information",
+  "summary": "Record meaningful directional relationships and scoped evidence; do not infer compatibility from labels. Review affected relationships and pins after revisions; preserve separate alternative/complement distinctions.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006",
+    "IDEA-000007",
+    "IDEA-000009",
+    "IDEA-000011",
+    "IDEA-000015"
+  ],
+  "acceptance_criteria": [
+    "Record meaningful directional relationships and scoped evidence; do not infer compatibility from labels.",
+    "Review affected relationships and pins after revisions; preserve separate alternative/complement distinctions."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

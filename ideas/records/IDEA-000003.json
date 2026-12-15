@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000003",
+  "title": "Independent canonical individual prompts",
+  "summary": "One stable identity and exact content version per self-contained copyable prompt; eight record responsibilities: identity/classification, purpose/applicability, context/capabilities/authority, body, outcomes/limitations, relationships/composition, quality/evidence, continuous history. Required, conditional and optional information; original 26-field verbatim list not recovered.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Content"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002"
+  ],
+  "evidence": []
+}

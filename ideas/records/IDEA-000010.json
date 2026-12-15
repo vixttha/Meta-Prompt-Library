@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000010",
+  "title": "Multidimensional classification",
+  "summary": "18 initial candidate categories: Project Recovery and Continuity; Defect Investigation; Conflict and Requirements Analysis; Gap and Functional Integrity; Auditing and Adversarial Review; Verification and Validation; Architecture and Dependencies; Simplification; Integration and Compatibility; Testing and Verification Infrastructure; Security and Risk; Performance; Documentation; Research and Evidence; Planning and Decision Support; Improvement and Maintenance; Release Readiness; Prompt Quality. Original 40 category concepts: project recovery, discovery, bug detection, conflict detection, issue investigation, gap analysis, root cause analysis, regression detection, auditing, verification, validation, adversarial review, architecture, code quality, simplification, refactoring, integration, dependency analysis, testing, security, performance, reliability, compatibility, configuration, documentation, research, evidence analysis, comparative analysis, decision support, planning, requirements, product design, implementation, improvement discovery, risk analysis, release readiness, maintenance, lifecycle management, knowledge management, prompt engineering. Use one primary category, meaningful secondary dimensions, aliases, domain, depth, action type, capability and evidence/lifecycle filters; activate categories only when justified.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Classification"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000005"
+  ],
+  "evidence": []
+}

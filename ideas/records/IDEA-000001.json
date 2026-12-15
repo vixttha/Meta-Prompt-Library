@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000001",
+  "title": "Universal reusable prompt library",
+  "summary": "Standalone documentation-only product for humans and existing agents equally; software engineering first, expansion into all meaningful domains; no mandatory execution engine, software infrastructure, provider, or product-specific dependencies.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Product identity"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [],
+  "evidence": []
+}

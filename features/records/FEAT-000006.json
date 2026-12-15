@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000006",
+  "title": "Shared Catalog and Canonical Navigation",
+  "summary": "Shared catalog references one canonical record per identity/version with valid links. Human and agent routes avoid competing copies and unnecessary indexes.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000005",
+    "IDEA-000009",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Shared catalog references one canonical record per identity/version with valid links.",
+    "Human and agent routes avoid competing copies and unnecessary indexes."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

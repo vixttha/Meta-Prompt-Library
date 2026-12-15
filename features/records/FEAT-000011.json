@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000011",
+  "title": "Quality and Evidence Preservation",
+  "summary": "Eight quality dimensions and five independent evidence types; scoped verdicts, limitations and exact versions. Proportionate structural, behavioral where applicable, and adversarial checks; no fabricated findings, unsupported independence or advanced qualification.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000012",
+    "IDEA-000013",
+    "IDEA-000014",
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Eight quality dimensions and five independent evidence types; scoped verdicts, limitations and exact versions.",
+    "Proportionate structural, behavioral where applicable, and adversarial checks; no fabricated findings, unsupported independence or advanced qualification."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

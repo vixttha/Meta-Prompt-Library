@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000012",
+  "title": "Evidence-based prompt quality",
+  "summary": "Eight dimensions: purpose/distinct value, instruction integrity, independent reusability, practical effectiveness, simplicity/efficiency, composition integrity, evidence/authority/trust, discoverability/preservation. Correct original count to 17. Five independent evidence types: structural, scenario, repeated, cross-environment, real-world. Four verdicts and three not-reviewed/tested/applicable states; evidence linked to exact version, failures and limitations; no arbitrary score.",
+  "kind": "process",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Quality"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000003",
+    "IDEA-000007"
+  ],
+  "evidence": []
+}

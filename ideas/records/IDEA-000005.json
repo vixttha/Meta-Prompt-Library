@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000005",
+  "title": "Agent-assisted discovery experience",
+  "summary": "Interpret objective, inspect available context and canonical instructions, assess capabilities and authorization, recommend smallest sufficient approach with exact references, alternatives and limitations. No fabricated entries; distinguish partial access, missing capability and genuine coverage gaps; selection is not execution.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Discovery"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000003",
+    "IDEA-000004"
+  ],
+  "evidence": []
+}

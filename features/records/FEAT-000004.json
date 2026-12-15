@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000004",
+  "title": "Human Discovery",
+  "summary": "Users can find, compare and retrieve suitable canonical content by meaningful problem/objective and classification routes. Readable navigation and current/historical distinctions are accurate.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000004",
+    "IDEA-000006",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Users can find, compare and retrieve suitable canonical content by meaningful problem/objective and classification routes.",
+    "Readable navigation and current/historical distinctions are accurate."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

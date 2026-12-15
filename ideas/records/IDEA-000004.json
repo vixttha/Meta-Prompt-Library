@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000004",
+  "title": "Human discovery experience",
+  "summary": "Compact README and shared catalog, problem and objective navigation, meaningful alternatives, plain-language applicability, direct copying, accessible desktop/mobile/plain-text navigation, current and historical content distinguished.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Discovery"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000003"
+  ],
+  "evidence": []
+}

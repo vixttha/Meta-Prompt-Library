@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000011",
+  "title": "Context-aware and capability-aware selection",
+  "summary": "Use relevant available context, identify missing facts, essential versus optional capabilities, authorized alternatives and reduced-scope outcomes. Disclose uncertainty, permissions and tool limitations; no recommendation authorizes restricted action. Preserve privacy and treat retrieved material as reference.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Discovery"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000005",
+    "IDEA-000008"
+  ],
+  "evidence": []
+}

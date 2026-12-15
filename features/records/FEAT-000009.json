@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000009",
+  "title": "Custom Composition Guidance",
+  "summary": "Document private composition approaches, context transfer, conflict and redundancy handling; distinguish unofficial from official. Usage is subject to actual applicable rights and receiving environment authority, with no mandatory runtime.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000008",
+    "IDEA-000011",
+    "IDEA-000018"
+  ],
+  "acceptance_criteria": [
+    "Document private composition approaches, context transfer, conflict and redundancy handling; distinguish unofficial from official.",
+    "Usage is subject to actual applicable rights and receiving environment authority, with no mandatory runtime."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

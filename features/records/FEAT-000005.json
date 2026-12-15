@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000005",
+  "title": "Agent-Assisted Discovery",
+  "summary": "Agent guidance supports contextual selection, canonical inspection, capabilities, authority and limitations. No invented official entries or automatic execution; demonstrate suitable recommendations in authorized scenarios.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000011",
+    "IDEA-000019"
+  ],
+  "acceptance_criteria": [
+    "Agent guidance supports contextual selection, canonical inspection, capabilities, authority and limitations.",
+    "No invented official entries or automatic execution; demonstrate suitable recommendations in authorized scenarios."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

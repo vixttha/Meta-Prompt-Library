@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000024",
+  "title": "Complete five-pillar release experience",
+  "summary": "Release complete within declared scope across all five pillars, not count-based. Require actual canonical content, usable discovery, reviewed compositions with appropriate end-to-end evaluation, quality/version/rights records and separate integration/release authorization. Preserve outstanding original source crosswalk, legal terms, visibility and practical evidence; no implementation or publication asserted.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Construction"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000002",
+    "IDEA-000012",
+    "IDEA-000017",
+    "IDEA-000018",
+    "IDEA-000022"
+  ],
+  "evidence": []
+}

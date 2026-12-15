@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000007",
+  "title": "Official prompt combinations",
+  "summary": "Ten candidates: COM-01 Quick Project Catch-Up (A01,A05); COM-02 Verified Project Recovery and Continuation (A02,B06,C02 when justified,A05; conditional); COM-03 Deep Project Investigation (A02,B02,B04,B06,C04); COM-04 Forensic Project Recovery (A03,A04,B08,B03 if approved/relevant,C08; conditional); COM-05 Deep Defect Discovery (B02,B09 if justified/available,B07 if defect found,C02); COM-06 Anti-AI-Slop Investigation (D02,D03 if distinct,D08; conditional); COM-07 Architecture and Integration Integrity (D01,D05,D06,D07 when relevant); COM-08 Verification and Completion Integrity (C03,C06,C02,C04); COM-09 Product Release Readiness (E03,E04 if applicable,E05 if required/authorized,E08); COM-10 Research and Decision Support (F01,F02,F03,F08). Exact version pins, distinct combined value, separate review and appropriate combined-use evidence; none developed or tested.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Composition"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000003",
+    "IDEA-000006"
+  ],
+  "evidence": []
+}

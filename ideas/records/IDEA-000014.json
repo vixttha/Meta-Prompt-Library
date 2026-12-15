@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000014",
+  "title": "Triple-perspective verification",
+  "summary": "Structural/logical, practical/behavioral, adversarial/reconciliation perspectives applied proportionately; same-agent reviews not independent reviewers. Seven scenario families: normal, context/capability limits, conflicting information, defect accuracy including clean cases, completeness/verification, authority/trust, complexity/composition. Eight defect classes with security/privacy/licensing explicit; severity, confidence, scope, priority and disposition separate. Advanced qualification requires separate approval.",
+  "kind": "process",
+  "origin": {
+    "created_by": "joint",
+    "source": "Meta-Prompt-Library planning Categories 1–12, Reconciliation Rounds 1–8, final closure and G0; owner requested controlled catalog population 2026-12-15. Exact original wording not fully recovered; planning only."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "Quality"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000012",
+    "IDEA-000013"
+  ],
+  "evidence": []
+}
