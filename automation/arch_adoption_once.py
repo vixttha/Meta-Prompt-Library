@@ -116,8 +116,12 @@ def verify_remote_commit(core, sha, expected_parent, local_files):
         raise RuntimeError("Remote tree was truncated; complete verification unavailable")
     remote = {}
     for item in tree["tree"]:
+        if item["type"] == "tree":
+            if item["mode"] != "040000":
+                raise RuntimeError("Unsupported remote directory mode: " + str(item.get("path")))
+            continue
         if item["type"] != "blob" or item["mode"] != "100644":
-            raise RuntimeError(f"Unsupported remote tree entry: {item.get('path')}")
+            raise RuntimeError("Unsupported remote file entry: " + str(item.get("path")))
         remote[item["path"]] = item["sha"]
     expected = {path: core.git_blob_sha(content) for path, content in local_files.items()}
     if remote != expected:
