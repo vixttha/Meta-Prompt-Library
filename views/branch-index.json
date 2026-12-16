@@ -1,0 +1,49 @@
+{
+  "branches": [],
+  "canonical_digest": "cba00f57859fe105f696939d44e23d242e0eb3cc434069c5f04d4ba16dbf04fa",
+  "counts": {
+    "absent": 0,
+    "present": 0,
+    "total": 0,
+    "unresolved": 0
+  },
+  "coverage": "unavailable",
+  "freshness": "unavailable",
+  "generated_at": "2026-12-16T20:02:56.590864+00:00",
+  "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
+  "investigation": {
+    "history_count": 0,
+    "latest_event_path": null,
+    "latest_receipt_path": null,
+    "latest_request_path": null,
+    "pending": [],
+    "receipt_count": 0,
+    "request_count": 0
+  },
+  "last_observed_at": null,
+  "last_successful_observation_at": null,
+  "last_successful_observation_id": null,
+  "limitations": [
+    "no observation recorded"
+  ],
+  "observation_configuration": {
+    "host_schedule_activation": "unverified",
+    "interval_seconds": null,
+    "mode": "manual"
+  },
+  "observation_id": null,
+  "observation_path": null,
+  "observation_provenance": null,
+  "observation_source": null,
+  "operational_status": {
+    "latest_attempt_complete": false,
+    "live_inventory": "unverified",
+    "live_schedule": "unverified",
+    "pending_operations": 0
+  },
+  "repository": "vixttha/Meta-Prompt-Library",
+  "repository_id": "repo_7427b29c35ee4ba4a66739818c0d5ced",
+  "source_head": "159f18e9b8783f5f09e12652172fad5820460c37",
+  "stale_after_seconds": 604800,
+  "view_version": 1
+}

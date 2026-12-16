@@ -1,9 +1,0 @@
-# Rights and provenance notice
-
-Publisher designation: `vixttha` / Meta-Prompt-Library. This identifies the project publisher, not a claim that the account name is a legal entity. The licensor is the actual rights holder granting the applicable rights through the project publisher, acting directly or through an authorized representative. The publisher designation is used for public identification; no separate legal entity or ownership of unprotected material is asserted.
-
-Coverage upon express adoption and authorized distribution: the eleven foundation Markdown documents in this exact development candidate, insofar as the licensor owns or controls eligible expression and compilation rights, under the accompanying [Content Use License](LICENSE.md). The license and notice document the terms and their scope; a review bundle alone is not adoption. Future prompt bodies, family records, combination records or other materials require express inclusion and applicable rights review. This notice does not relicense any prior revision, the Provenistem branch, A.R.C.H, BNAI, third-party works or historical grants.
-
-The foundation reflects owner-directed planning and AI-assisted drafting. Human authorship and copyright eligibility are not asserted for every passage. No external package files, copied license text or complete external source material were identified in the bounded document review. This is not independent title clearance or a similarity guarantee. Preserve any identified third-party rights and notices; review disputed or uncertain material before distribution.
-
-External submissions are not accepted into the canonical library until the necessary submission rights and applicable contribution arrangements have been approved. No trademark registration is asserted. Rights inquiries can use the official repository's authorized contact channel when established; do not post confidential details in public issues.
