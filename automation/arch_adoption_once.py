@@ -131,13 +131,14 @@ def publish_candidate(core, store, local_candidate, parent, old_remote_oid, node
     files = store.tree(local_candidate)
     parent_files = store.tree(parent)
     deleted = sorted(set(parent_files) - set(files))
-    if deleted:
-        raise RuntimeError("Candidate unexpectedly deletes existing files: " + ", ".join(deleted))
-    base_tree = store.git("rev-parse", parent + "^{tree}").decode("ascii").strip()
+    if deleted and parent != EXPECTED_EXISTING["main"]:
+        raise RuntimeError("Non-bootstrap candidate unexpectedly deletes existing files")
+    base_tree = None if deleted else store.git("rev-parse", parent + "^{tree}").decode("ascii").strip()
+    changed_paths = sorted(files) if deleted else sorted(
+        path for path in files if parent_files.get(path) != files[path]
+    )
     entries = []
-    for path in sorted(files):
-        if parent_files.get(path) == files[path]:
-            continue
+    for path in changed_paths:
         blob, _ = api_request(
             f"/repos/{TARGET}/git/blobs",
             "POST",
@@ -149,10 +150,13 @@ def publish_candidate(core, store, local_candidate, parent, old_remote_oid, node
         entries.append({"path": path, "mode": "100644", "type": "blob", "sha": expected_blob})
     if not entries:
         raise RuntimeError("Candidate has no tree changes")
+    tree_payload = {"tree": entries}
+    if base_tree is not None:
+        tree_payload["base_tree"] = base_tree
     tree, _ = api_request(
         f"/repos/{TARGET}/git/trees",
         "POST",
-        {"base_tree": base_tree, "tree": entries},
+        tree_payload,
     )
     local_tree = store.git("rev-parse", local_candidate + "^{tree}").decode("ascii").strip()
     if tree.get("sha") != local_tree:
@@ -214,11 +218,16 @@ def main():
     package = {}
     blobs = {}
     for path in sorted(core.PACKAGE_PATHS):
-        source_path = source_root / "distribution" / path
+        if path == "LICENSE":
+            source_path = source_root / "LICENSE"
+            source_blob_path = "LICENSE"
+        else:
+            source_path = source_root / "distribution" / path
+            source_blob_path = "distribution/" + path
         if not source_path.is_file():
             raise RuntimeError("Pinned consumer package file is missing: " + path)
         content = source_path.read_text(encoding="utf-8")
-        blob = git(["git", "rev-parse", f"{SOURCE_SHA}:distribution/{path}"], cwd=source_root)
+        blob = git(["git", "rev-parse", f"{SOURCE_SHA}:{source_blob_path}"], cwd=source_root)
         if core.git_blob_sha(content) != blob:
             raise RuntimeError("Pinned source blob mismatch: " + path)
         package[path] = content
