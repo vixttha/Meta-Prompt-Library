@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-16T20:03:11.117214+00:00",
+  "historical_role": "Unknown",
+  "id": "br_a3210e46cf5b4dbd99ed2ae8ebac91a9",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_e862c7d44225419793ea5fa7ded2a084",
+  "last_seen": "2026-12-16T20:03:11.117214+00:00",
+  "name": "planning/g2-core-library-content",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_7427b29c35ee4ba4a66739818c0d5ced",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "597691d213bce6530cea650d06441778ca21444e"
+}

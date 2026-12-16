@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "maintenance/arch-adoption-runner",
+    "presence": "present",
+    "tip": "eb23aeafe733f02b472cb452620930f2d9a40669"
+  },
+  "before": null,
+  "branch_id": "br_73582d259d7b431ca51a71f6908f61a9",
+  "id": "evt_c40479d21d774dd4a7ac8c6350a3d482",
+  "kind": "discovered",
+  "observation_id": "obs_e862c7d44225419793ea5fa7ded2a084",
+  "recorded_at": "2026-12-16T20:03:11.117214+00:00",
+  "repository_id": "repo_7427b29c35ee4ba4a66739818c0d5ced",
+  "schema_version": 1
+}

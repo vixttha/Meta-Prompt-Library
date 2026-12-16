@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "development/g1-foundation",
+    "presence": "present",
+    "tip": "59bfe953ef48aa89f2cffcf3fbd0b388e25b8084"
+  },
+  "before": null,
+  "branch_id": "br_5db5aab36737480d8b3fc0c4c0f86695",
+  "id": "evt_cdfa38de8eab48dd8f100f00744d6b12",
+  "kind": "discovered",
+  "observation_id": "obs_e862c7d44225419793ea5fa7ded2a084",
+  "recorded_at": "2026-12-16T20:03:11.117214+00:00",
+  "repository_id": "repo_7427b29c35ee4ba4a66739818c0d5ced",
+  "schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "planning/g2-core-library-content",
+    "presence": "present",
+    "tip": "597691d213bce6530cea650d06441778ca21444e"
+  },
+  "before": null,
+  "branch_id": "br_a3210e46cf5b4dbd99ed2ae8ebac91a9",
+  "id": "evt_eeb8277fee64474584c56c98714d2330",
+  "kind": "discovered",
+  "observation_id": "obs_e862c7d44225419793ea5fa7ded2a084",
+  "recorded_at": "2026-12-16T20:03:11.117214+00:00",
+  "repository_id": "repo_7427b29c35ee4ba4a66739818c0d5ced",
+  "schema_version": 1
+}

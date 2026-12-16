@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "main",
+    "presence": "present",
+    "tip": "159f18e9b8783f5f09e12652172fad5820460c37"
+  },
+  "before": null,
+  "branch_id": "br_d18d3b4833a248148ace3e897f51848a",
+  "id": "evt_f4716b6acc7b42f0bee3dfc4d887374d",
+  "kind": "discovered",
+  "observation_id": "obs_e862c7d44225419793ea5fa7ded2a084",
+  "recorded_at": "2026-12-16T20:03:11.117214+00:00",
+  "repository_id": "repo_7427b29c35ee4ba4a66739818c0d5ced",
+  "schema_version": 1
+}
